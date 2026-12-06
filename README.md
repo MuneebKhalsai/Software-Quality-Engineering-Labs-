@@ -21,7 +21,7 @@ Every lab is organised in the same way:
 - `Tasks/` – one folder per assigned task, containing the Python source code
 - `Output/screenshots/` – screenshots showing the code and the execution results
 - `Output/results/` – a short result report for the lab
-- `SQE-Lab-XX-Manual.docx` – the completed lab manual for that lab
+- `SQE-Lab-XX-Manual.docx` – the completed lab manual (where provided)
 
 ## Completed Labs
 
@@ -32,6 +32,8 @@ Every lab is organised in the same way:
 | [Lab 03](Lab-03) | Interacting with Form Elements | 4 | Completed |
 | [Lab 04](Lab-04) | Handling Alerts & Pop-ups | 3 | Completed |
 | [Lab 05](Lab-05) | Waiting Mechanisms (Basic) | 2 | Completed |
+| [Lab 06](Lab-06) | Capturing Screenshots | 3 | Completed |
+| [Lab 07](Lab-07) | Form Validation and Error Messages | 3 | Completed |
 
 ### Lab Summaries
 
@@ -46,6 +48,11 @@ Every lab is organised in the same way:
   and prompt dialogs and verify the page response.
 - **Lab 05 – Waiting Mechanisms (Basic):** use implicit and explicit waits
   for dynamic web elements and compare their behaviour.
+- **Lab 06 – Capturing Screenshots:** capture full-page screenshots, element
+  screenshots, and automatic screenshots when a test fails.
+- **Lab 07 – Form Validation and Error Messages:** trigger required-field
+  validation, check invalid input formats, and verify application error
+  messages.
 
 ## Repository Structure
 
@@ -99,11 +106,29 @@ Software-Quality-Engineering-Labs/
 │       ├── screenshots/
 │       └── results/
 │
-└── Lab-05/
-    ├── SQE-Lab-05-Manual.docx
+├── Lab-05/
+│   ├── SQE-Lab-05-Manual.docx
+│   ├── Tasks/
+│   │   ├── Task-01/
+│   │   └── Task-02/
+│   └── Output/
+│       ├── screenshots/
+│       └── results/
+│
+├── Lab-06/
+│   ├── Tasks/
+│   │   ├── Task-01/
+│   │   ├── Task-02/
+│   │   └── Task-03/
+│   └── Output/
+│       ├── screenshots/
+│       └── results/
+│
+└── Lab-07/
     ├── Tasks/
     │   ├── Task-01/
-    │   └── Task-02/
+    │   ├── Task-02/
+    │   └── Task-03/
     └── Output/
         ├── screenshots/
         └── results/
@@ -155,8 +180,9 @@ Screenshots for every task are stored under:
 Lab-XX/Output/screenshots/Task-YY/
 ```
 
-Each task folder contains the code screenshot(s) and the terminal output
-screenshot. Result reports are stored under `Lab-XX/Output/results/`.
+Each task folder contains the relevant execution screenshots and terminal
+output screenshots. Result reports are stored under
+`Lab-XX/Output/results/`.
 
 ## Lab Instructor
 
